@@ -64,6 +64,7 @@
 - ICML 2025, Building Physically Plausible World Models. [Website](https://physical-world-modeling.github.io/).
 ## related: World Models
 - Leo Fan's List. [Website](https://github.com/leofan90/Awesome-World-Models).
+- Awesome Embodied AI. [Website](https://github.com/fendouai/awesome-embodied-ai).
 - ICML 2025 (Oral), Temporal Difference Flows. [Paper](https://arxiv.org/abs/2503.09817).
 - ICML 2025 (Spotlight), Novelty Detection in Reinforcement Learning with World Models. [Paper](https://arxiv.org/abs/2310.08731v4).
 - arxiv 2025, 03, Denoising Hamiltonian Network for Physical Reasoning. [Paper](https://arxiv.org/abs/2503.07596).
