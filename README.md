@@ -4,6 +4,7 @@
 - arxiv 2024, 11, Understanding World or Predicting Future? A Comprehensive Survey of World Models [Paper](https://arxiv.org/pdf/2411.14499).
 ## benchmark
 - arXiv 2024, 03, HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation [Paper](https://arxiv.org/abs/2403.10506) [Website](https://sferrazza.cc/humanoidbench_site/). $15$ whole-body manipulation and $12$ locomotion tasks. This repo contains the code for environments and training.
+- 2026, Modo: An Open Simulator for Checking Whether Robot World Models Rank Policies Like Physics [Code](https://github.com/CLICKPCLICK/modo-sim) [Website](https://huggingface.co/spaces/clickpclick/modo-pusht-env). MuJoCo Push-T and Push-L tasks with exact ground-truth state, and a Fidelity Benchmark that runs each policy both in physics and inside a learned world model, then compares the rankings (Spearman, MMRV) and the per-policy scoring bias.
 ## dataset
 - Pysical AI [Website](https://huggingface.co/collections/nvidia/physical-ai-67c643edbb024053dcbcd6d8).
 - AgiBot World [Website](https://github.com/OpenDriveLab/AgiBot-World). 1 million+ trajectories from 100 robots.
